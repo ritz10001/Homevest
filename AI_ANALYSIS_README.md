@@ -204,7 +204,7 @@ return (
 
 ## API Key
 
-Gemini API Key: `AIzaSyC0r9i88EVwzQL5T-py52ycE4F-4I02M_o`  
+Gemini API Key: not committed. Set your own key locally.  
 Stored in: `.env.local` as `GEMINI_API_KEY`
 
 ## Testing

@@ -3,7 +3,7 @@
  */
 
 const FEATHERLESS_API_URL = 'https://api.featherless.ai/v1/chat/completions';
-const FEATHERLESS_API_KEY = process.env.NEXT_PUBLIC_FEATHERLESS_API_KEY || process.env.FEATHERLESS_API_KEY;
+const FEATHERLESS_API_KEY = process.env.FEATHERLESS_API_KEY;
 
 export interface ChatMessage {
   role: 'system' | 'user' | 'assistant';

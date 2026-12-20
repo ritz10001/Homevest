@@ -1,7 +1,7 @@
 // Test if API key is valid
 const fetch = require('node-fetch');
 
-const API_KEY = 'AIzaSyC0r9i88EVwzQL5T-py52ycE4F-4I02M_o';
+const API_KEY = process.env.GEMINI_API_KEY;
 
 async function testAPIKey() {
   console.log('🔑 Testing API key...\n');

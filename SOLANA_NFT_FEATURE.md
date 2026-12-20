@@ -32,7 +32,7 @@ Users can now mint their property analysis as an NFT on the Solana blockchain. T
 ```bash
 NEXT_PUBLIC_SOLANA_NETWORK=devnet
 NEXT_PUBLIC_SOLANA_RPC_URL=https://api.devnet.solana.com
-NFT_STORAGE_API_KEY=265b6e29.1be5b5c62fe34fd7a42d3b37b75a6c9b
+NFT_STORAGE_API_KEY=your_nft_storage_key_here
 SOLANA_PROGRAM_ID=7Bj6m1zoah3iFe4FXAbsUkWzrBYjzPzB6qx5bu3UVGfn
 ```
 
@@ -122,7 +122,7 @@ npm install @solana/web3.js @solana/spl-token @metaplex-foundation/js nft.storag
 
 ### IPFS Storage
 - **Provider**: NFT.Storage
-- **API Key**: `265b6e29.1be5b5c62fe34fd7a42d3b37b75a6c9b`
+- **API Key**: set `NFT_STORAGE_API_KEY` in `.env.local` (not committed)
 - **Storage**: Permanent, decentralized
 - **Cost**: Free
 

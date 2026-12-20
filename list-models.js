@@ -1,6 +1,6 @@
 const { GoogleGenerativeAI} = require('@google/generative-ai');
 
-const genAI = new GoogleGenerativeAI('AIzaSyC0r9i88EVwzQL5T-py52ycE4F-4I02M_o');
+const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
 async function listModels() {
   try {

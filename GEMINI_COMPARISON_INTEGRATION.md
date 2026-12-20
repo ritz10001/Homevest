@@ -78,7 +78,7 @@ Monthly: 1,534 | Affordability: 90/100 (Affordable) | DTI: 28.0% | Cash needed: 
 
 ### Environment Variables
 ```bash
-GEMINI_API_KEY='AIzaSyBCgH91Qf9k3FGS_waxvkgdCuKogl55FJU'
+GEMINI_API_KEY=your_gemini_api_key_here
 ```
 
 ### Model Settings
